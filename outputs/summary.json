@@ -1,0 +1,15 @@
+{
+  "rows": 2800,
+  "columns": 19,
+  "missing_values": 0,
+  "total_revenue_usd_millions": 60.53,
+  "overall_defect_rate_pct": 2.57,
+  "worst_supplier": "Supplier_E",
+  "worst_supplier_defect_pct": 5.1,
+  "best_supplier": "Supplier_A",
+  "best_supplier_defect_pct": 1.12,
+  "supplier_anova_p": 0.0,
+  "fastest_mode": "Air",
+  "fastest_mode_days": 2.05,
+  "stockout_risk_rate_pct": 22.64
+}

@@ -1,0 +1,5 @@
+product_type,skus,total_revenue_usd,stockout_risk_pct,avg_defect_pct
+Skincare,871,19657712.93,21.58,2.6
+Cosmetics,684,18095836.78,20.91,2.53
+Haircare,785,13078242.12,23.69,2.53
+Wellness,460,9699469.88,25.43,2.61

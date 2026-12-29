@@ -1,0 +1,6 @@
+supplier_name,skus,mean_defect_pct,pass_rate_pct,fail_rate_pct,avg_mfg_lead_days,total_revenue_usd
+Supplier_E,433,5.1,23.09,54.04,19.55,9160872.21
+Supplier_D,473,3.81,42.92,30.87,17.88,10083590.14
+Supplier_C,584,2.4,67.12,14.04,16.37,12784175.22
+Supplier_B,631,1.62,77.18,6.97,14.61,13592185.64
+Supplier_A,679,1.12,82.92,4.42,13.41,14910438.5

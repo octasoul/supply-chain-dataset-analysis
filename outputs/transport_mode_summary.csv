@@ -1,0 +1,5 @@
+transport_mode,shipments,avg_ship_days,avg_ship_cost_usd,avg_total_lead_days
+Air,559,2.05,79.28,20.21
+Road,1138,4.69,30.43,25.23
+Rail,671,6.32,23.75,28.88
+Sea,432,14.41,18.17,45.6
